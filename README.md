@@ -30,6 +30,6 @@ Edit `src/page.html` (both languages side by side), run `python3 build.py`, push
 
 ```bash
 pip install weasyprint
-python -m weasyprint ko/index.html LE-HOANG-PHUC-resume.pdf
-python -m weasyprint index.html LE-HOANG-PHUC-resume-vi.pdf
+sed 's/\xc2\xa0/ /g' ko/index.html | python -m weasyprint -u ko/index.html - LE-HOANG-PHUC-resume.pdf
+sed 's/\xc2\xa0/ /g' index.html | python -m weasyprint -u index.html - LE-HOANG-PHUC-resume-vi.pdf
 ```

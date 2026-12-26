@@ -55,6 +55,7 @@ html{scroll-padding-top:24px}
   .wrap{max-width:904px}
   .when{width:190px;padding-top:3px;line-height:1.45}
   .what{flex:1;min-width:0;font-size:16.5px;color:var(--gray)}
+  .what h3{color:var(--ink)}
   .what ul{font-size:16.5px}
   .intro p{max-width:none;margin-bottom:16px}
   .intro ul{font-size:18px;line-height:1.6;margin-bottom:18px}
@@ -80,9 +81,9 @@ html{scroll-padding-top:24px}
   h2{font-size:50px}
   .contact{font-size:18px}
   .badge{font-size:16.5px}
-  .when{width:270px;font-size:18px}
+  .when{width:236px;font-size:18px}
   .what,.what ul{font-size:19.5px}
-  .what h3{font-size:25px}
+  .what h3{font-size:24px}
   .what li{padding:4px 0}
   .intro p{font-size:22px}
   .intro ul{font-size:21px}
@@ -99,7 +100,7 @@ html{scroll-padding-top:24px}
   @supports ((animation-timeline:view()) and (animation-range:entry)){
     @keyframes rise{from{opacity:0;transform:translateY(36px)}}
     @keyframes leave{to{opacity:0;transform:translateY(-60px) scale(.96)}}
-    .wrap>h2,.job,.intro>p,.intro>ul>li,.gallery figure{animation:rise linear backwards;animation-timeline:view();animation-range:entry 0px entry 200px}
+    .wrap>h2,.job,.intro>p,.intro>ul>li,.gallery figure{animation:rise linear backwards;animation-timeline:view();animation-range:entry 0px entry 110px}
     .hero .wrap{animation:leave linear forwards;animation-timeline:view();animation-range:exit 20% exit 100%}
   }
 }

@@ -29,6 +29,7 @@ html{scroll-padding-top:24px}
   h2,.sub{break-after:avoid}
   .wrap>h2{margin-bottom:8px}
   .contact{padding-right:120px}
+  :lang(vi) #career{break-before:page}
   .sub{margin-bottom:8px}
   .job{padding:6px 0}
   .what p{margin:0}

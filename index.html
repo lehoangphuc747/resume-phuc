@@ -3,9 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LE HOANG PHUC - CV ứng viên tư vấn du học Hàn Quốc</title>
+<title>Lê Hoàng Phúc - CV ứng viên tư vấn du học Hàn Quốc</title>
 <meta name="theme-color" content="#f0f0f4">
-<meta name="description" content="CV của Lê Hoàng Phúc, ứng tuyển vị trí tư vấn du học Hàn Quốc. TOPIK cấp 5, visa D-2, học viên thạc sĩ Quản trị kinh doanh tại Đại học Quốc gia Kangwon.">
+<meta name="format-detection" content="telephone=no, email=no">
+<meta name="description" content="CV của Lê Hoàng Phúc, ứng tuyển vị trí tư vấn du học Hàn Quốc. TOPIK 5, visa D-2-3, học viên thạc sĩ Quản trị kinh doanh tại Đại học Quốc gia Kangwon.">
 <link rel="alternate" hreflang="vi" href="./">
 <link rel="alternate" hreflang="ko" href="ko/">
 <style>
@@ -83,7 +84,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
   .intro p{font-size:17.5px}
 }
 @media print{
-  @page{size:A4;margin:11mm}
+  @page{size:A4;margin:10mm}
   body{font-size:11.5px;line-height:1.5}
   nav{display:none}
   section{padding:8px 0}
@@ -213,16 +214,69 @@ footer .download-btn{background:var(--now);color:var(--ink);margin-top:0;padding
 /* Floating language toggle and back-to-top button */
 html{scroll-padding-top:24px}
 .langs,.to-top{position:fixed;z-index:50;border-radius:999px;background:rgba(255,255,255,.72);backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);border:1px solid rgba(255,255,255,.8);box-shadow:0 6px 24px rgba(0,0,0,.14)}
-.langs{top:14px;right:16px;display:flex;gap:2px;padding:4px}
-.langs a{display:flex;align-items:center;justify-content:center;min-width:46px;min-height:44px;border-radius:999px;font-size:14px;font-weight:700;color:var(--gray)}
+.langs{top:14px;left:50%;transform:translateX(-50%);display:grid;grid-template-columns:1fr 1fr;padding:4px;view-transition-name:langs}
+.langs a{display:flex;align-items:center;justify-content:center;min-width:112px;min-height:44px;padding:0 16px;white-space:nowrap;border-radius:999px;font-size:14px;font-weight:700;color:var(--gray)}
 .langs a:hover{text-decoration:none;color:var(--ink)}
-.langs a.cur{background:var(--ink);color:#fff}
+.langs a.cur{background:var(--ink);color:#fff;view-transition-name:lang-thumb}
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
 .to-top{right:16px;bottom:20px;display:flex;align-items:center;justify-content:center;width:48px;height:48px;color:var(--ink);visibility:hidden;opacity:0;transform:translateY(12px);transition:opacity .25s ease,transform .25s ease,visibility .25s}
 .to-top.show{visibility:visible;opacity:1;transform:none}
 @media screen and (max-width:1000px){.langs{position:absolute}}
-@media screen and (max-width:640px){.hero{padding-top:76px}footer{padding-bottom:84px}}
+@media screen and (max-width:640px){footer{padding-bottom:84px}}
 @media(prefers-reduced-motion:reduce){.to-top{transition:none}}
 @media print{.langs,.to-top{display:none}}
+/* First screen fills the device; sizes follow its height so nothing is cut */
+@media screen{
+  .hero{display:flex;align-items:center;min-height:100vh;min-height:100svh;padding:84px 0 40px}
+  .hero .wrap{width:100%}
+  .hero img{width:auto;height:clamp(90px,min(34vh,100vh - 505px),340px);height:clamp(90px,min(34svh,100svh - 505px),340px);aspect-ratio:3/4;margin-bottom:clamp(16px,3.5vh,36px)}
+  .contact,.badges{margin-top:clamp(14px,2.6vh,26px)}
+  .hero .download-btn{margin-top:clamp(18px,3.4vh,34px)}
+}
+@media screen and (max-width:360px){.hero h1{font-size:31px;white-space:nowrap}}
+/* Click-to-copy contact details */
+.copy{position:relative;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.copy button{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 6px;border:0;border-radius:10px;background:none;font:inherit;color:var(--link);cursor:pointer}
+.copy button:hover{background:rgba(0,102,204,.08)}
+.copy b{font-weight:500}
+.copy svg{opacity:.6}
+.tip{position:absolute;left:50%;top:calc(100% - 6px);z-index:1;transform:translateX(-50%);padding:5px 12px;border-radius:999px;background:var(--ink);color:#fff;font-size:13px;opacity:0;pointer-events:none;transition:opacity .2s}
+.tip.on{opacity:1}
+@media screen{.contact{gap:0 18px}}
+@media screen and (max-width:640px){.copy button{min-height:40px}}
+@media screen and (max-width:360px){.badge{font-size:13px;padding:7px 11px}.badges{gap:6px}}
+@media print{.copy svg,.tip,.go.file{display:none}.copy button{min-height:0;padding:0}}
+/* Phone held sideways: photo beside the text */
+@media screen and (max-height:500px) and (min-width:560px){
+  .hero{padding:76px 0 16px}
+  .hero .wrap{display:grid;grid-template-columns:auto auto;justify-content:center;align-content:center;column-gap:40px;text-align:left}
+  .hero img{grid-row:1/span 5;align-self:center;height:min(230px,58vh);margin:0}
+  .hero h1{font-size:36px}
+  .copy button{min-height:34px}
+  .contact,.badges{justify-content:flex-start;margin-top:10px}
+  .hero .download-btn{justify-self:start;margin-top:14px;padding:11px 24px}
+}
+/* One grid for every section: label on the left, bullets on the right */
+.what ul,.intro ul{list-style:disc;margin:0 0 0 20px}
+.what h3+ul{margin-top:8px}
+.what li::marker,.intro li::marker{color:#a1a1a6}
+.intro ul ul{list-style:circle;margin-top:4px}
+.intro a strong{color:var(--link)}
+.go{display:inline-block;color:var(--link);font-size:15.5px;overflow-wrap:anywhere}
+@media screen{
+  .wrap{max-width:904px}
+  .when{width:190px;padding-top:3px;line-height:1.45}
+  .what{flex:1;min-width:0;font-size:16.5px;color:var(--gray)}
+  .what ul{font-size:16.5px}
+  .intro p{max-width:none;margin-bottom:16px}
+  .intro ul{font-size:18px;line-height:1.6;margin-bottom:18px}
+  .intro ul ul{font-size:16.5px;color:var(--gray);margin-bottom:0}
+  .intro li{padding:4px 0}
+  .what .go{margin:6px 0 0 20px;padding:4px 0}
+  .job.line{padding:18px 0}
+  h2.next{margin-top:64px}
+}
+@media screen and (max-width:640px){.when{width:auto}.intro ul{font-size:16.5px}.intro ul ul{font-size:15.5px}h2.next{margin-top:44px}}
 /* Activity photos */
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .gallery figure{margin:0;border-radius:22px;overflow:hidden;background:var(--card);box-shadow:0 4px 24px rgba(0,0,0,.06)}
@@ -232,6 +286,35 @@ html{scroll-padding-top:24px}
 .gallery figcaption b{display:block;color:var(--ink);font-size:17px;margin-bottom:2px}
 @media(max-width:860px){.gallery{grid-template-columns:1fr}.gallery img{height:auto;max-height:560px}}
 @media print{#activities{display:none}}
+/* Desktop: wider column and larger text */
+@media screen and (min-width:1001px){
+  .wrap{max-width:1240px;padding-inline:56px}
+  h2{font-size:50px}
+  .contact{font-size:18px}
+  .badge{font-size:16.5px}
+  .when{width:270px;font-size:18px}
+  .what,.what ul{font-size:19.5px}
+  .what h3{font-size:25px}
+  .what li{padding:4px 0}
+  .intro p{font-size:22px}
+  .intro ul{font-size:21px}
+  .intro ul ul{font-size:19.5px}
+  .go{font-size:18px}
+  .gallery{gap:24px}
+  .gallery img{height:420px}
+  .gallery figcaption{font-size:17.5px}
+  .gallery figcaption b{font-size:19.5px}
+  footer{font-size:16px}
+}
+/* Scroll effects: rows rise in, the first screen drifts away */
+@media screen and (prefers-reduced-motion:no-preference){
+  @supports ((animation-timeline:view()) and (animation-range:entry)){
+    @keyframes rise{from{opacity:0;transform:translateY(36px)}}
+    @keyframes leave{to{opacity:0;transform:translateY(-60px) scale(.96)}}
+    .wrap>h2,.job,.intro>p,.intro>ul>li,.gallery figure{animation:rise linear backwards;animation-timeline:view();animation-range:entry 0px entry 200px}
+    .hero .wrap{animation:leave linear forwards;animation-timeline:view();animation-range:exit 20% exit 100%}
+  }
+}
 .wrap>h2{margin-bottom:36px}
 @media(max-width:640px){.wrap>h2{margin-bottom:24px}}
 /* PDF: ccmp off keeps Vietnamese accents intact when text is copied or parsed */
@@ -240,18 +323,25 @@ html{scroll-padding-top:24px}
   h2,.sub{break-after:avoid}
   .wrap>h2{margin-bottom:8px}
   .contact{padding-right:120px}
-  :lang(vi) #career{break-before:page}
+  #education{break-before:page}
+  section{padding:4px 0}
+  .badges{margin-top:9px}
   .sub{margin-bottom:8px}
-  .job{padding:6px 0}
+  .job{padding:3.5px 0}
   .what p{margin:0}
-  .what ul{margin-top:3px}
-  .what li{padding:0 0 2px}
-  .what{flex:1}
-  .edu .item{padding:8px 0}
+  .what ul,.what h3+ul{margin-top:2px}
+  .what li{padding:0 0 .5px}
+  .what{flex:none;width:calc(100% - 142px);font-size:11.5px}
+  .what ul{font-size:11.5px;line-height:1.45}
+  .when{width:120px}
+  .job.line{padding:4px 0;align-items:baseline}
+  .job.line .when{padding-top:0}
+  .intro li{padding:0}
+  .intro ul{font-size:11.5px;line-height:1.42;margin-bottom:5px}
+  .intro ul ul{margin:0 0 0 18px}
+  .go{font-size:11px;margin-left:20px}
+  h2.next{margin-top:14px}
   footer{padding-top:8px}
-  :lang(vi) .intro p,:lang(vi) .strength p,:lang(vi) .what p,:lang(vi) .what ul{font-size:11px;line-height:1.42}
-  :lang(vi) .strength h3,:lang(vi) .what h3{font-size:13.5px}
-  :lang(vi) .service p,:lang(vi) .edu p{font-size:11px}
 }
 
 </style>
@@ -259,77 +349,137 @@ html{scroll-padding-top:24px}
 <body>
 
 <nav class="langs" aria-label="Ngôn ngữ">
-  <a href="./" hreflang="vi" lang="vi" aria-label="Tiếng Việt" class="cur" aria-current="page">VI</a>
-  <a href="ko/" hreflang="ko" lang="ko" aria-label="한국어">KO</a>
+  <a href="./" hreflang="vi" class="cur" aria-current="page">Tiếng Việt</a>
+  <a href="ko/" hreflang="ko">Tiếng Hàn</a>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
     <img src="photo.jpg" alt="Ảnh chân dung Lê Hoàng Phúc">
-    <h1>LE HOANG PHUC<span class="ko">Lê Hoàng Phúc</span></h1>
+    <h1>LÊ HOÀNG PHÚC</h1>
     <div class="contact">
-      <span>Email <a href="mailto:lehoangphuc7477@gmail.com">lehoangphuc7477@gmail.com</a></span>
-      <span>Điện thoại <a href="tel:+821039403686">+82 10-3940-3686</a></span>
+      <span class="copy">Email: <button type="button" title="Bấm để sao chép"><b>lehoangphuc7477@gmail.com</b><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button><span class="tip" role="status"></span></span>
+      <span class="copy">KR: <button type="button" title="Bấm để sao chép"><b>010.3940.3686</b><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button><span class="tip" role="status"></span></span>
+      <span class="copy">VN: <button type="button" title="Bấm để sao chép"><b>034.65.98.402</b><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button><span class="tip" role="status"></span></span>
     </div>
     <div class="badges">
-      <span class="badge"><strong>Visa D-2</strong></span>
-      <span class="badge"><strong>TOPIK cấp 5</strong></span>
+      <span class="badge"><strong>Visa D-2-3</strong></span>
+      <span class="badge"><strong>TOPIK 5</strong></span>
+      <span class="badge"><strong>Học bổng GCS</strong></span>
     </div>
     <a class="download-btn" href="LE-HOANG-PHUC-resume-vi.pdf" download>Tải CV PDF</a>
   </div>
 </header>
 
 <section class="alt" id="intro">
-  <div class="wrap reveal">
+  <div class="wrap">
     <h2>Giới thiệu bản thân</h2>
     <div class="intro">
       <p>Xin chào, tôi là Lê Hoàng Phúc, ứng tuyển vị trí tư vấn du học Việt Nam.</p>
-      <p>Tôi từng chuẩn bị ba bộ hồ sơ du học Hàn Quốc, đều được nhận học bổng và cấp visa. Hai bộ là của chính tôi: chương trình trao đổi sinh viên tại Đại học Wonkwang và chương trình thạc sĩ ngành Quản trị kinh doanh tại Đại học Quốc gia Kangwon (Global Chuncheon Scholarship). Bộ còn lại, tôi giúp một người bạn nộp hồ sơ thạc sĩ ngành Khoa học làm vườn tại Đại học Quốc gia Gyeongsang (Future Global Leader Program). Vì tự chuẩn bị từ hồ sơ nộp trường đến hồ sơ visa nộp Lãnh sự quán, tôi hiểu những chỗ người nộp thường gặp khó khăn. Tại Viện King Sejong Đà Lạt, tôi xử lý hồ sơ cho học viên trực tuyến của các trung tâm du học, nhờ đó rèn được thói quen kiểm tra kỹ lưỡng và giải thích phù hợp với từng người. Tôi cũng đạt TOPIK cấp 5, có thể xem xét hồ sơ và trao đổi công việc bằng tiếng Hàn.</p>
-      <p>Tôi thích học hỏi và cũng thấy vui khi giúp người khác học. Tôi tham gia quản lý Anki Vietnam, cộng đồng học tập hơn 70.000 thành viên. Theo tổng kết cuối năm 2026 của Facebook, cộng đồng này thuộc top 10% nhóm giáo dục và thông tin trên toàn thế giới. Website của cộng đồng có khoảng 37.800 người truy cập và 104.000 lượt xem mỗi tháng.</p>
-      <p>Tôi đi làm thêm để trau dồi tiếng Hàn. Ở đó, tôi thấy nhiều du học sinh vừa học vừa làm gần như không còn thời gian học tiếng Hàn. Vì vậy, tôi cùng bạn phát triển HaechiVN, trang web giúp mọi người học tiếng Hàn cả trên đường đi làm hay trong giờ nghỉ. Sau khoảng 6 tuần ra mắt, trang web đạt khoảng 1.550 lượt truy cập và 19.000 lượt xem.</p>
-      <p>Với những kinh nghiệm này, tôi mong được hướng dẫn học sinh Việt Nam chuẩn bị hồ sơ một cách chính xác và trung thực. Xin cảm ơn.</p>
+      <ul>
+        <li><strong>Tự chuẩn bị 3 bộ hồ sơ du học Hàn Quốc</strong>, đều đạt <strong>học bổng toàn phần 100%</strong> và được cấp visa:
+          <ul>
+            <li>Trao đổi sinh viên, Đại học Wonkwang</li>
+            <li><strong>GCS</strong> (Global Chuncheon Scholarship) - Học bổng toàn phần chương trình thạc sĩ, Đại học Quốc gia Kangwon</li>
+            <li><strong>FGLP</strong> (Future Global Leader Program) - Học bổng toàn phần chương trình thạc sĩ, Đại học Quốc gia Gyeongsang (Mentor và xử lý hồ sơ)</li>
+          </ul>
+        </li>
+        <li>Có khả năng tìm hiểu, chuẩn bị và xử lý hồ sơ du học.</li>
+        <li>Từng xử lý hồ sơ cho học viên học trực tuyến của các trung tâm du học tại Viện King Sejong Đà Lạt.</li>
+        <li>Có khả năng đọc và xử lý hồ sơ tiếng Hàn lẫn tiếng Việt.</li>
+        <li>Admin của:
+          <ul>
+            <li><a href="https://www.facebook.com/groups/ankivocabulary/" target="_blank" rel="noopener"><strong>Anki Việt Nam</strong></a> - Cộng đồng học tập trên Facebook hơn 70.000 thành viên (top 10% nhóm giáo dục và thông tin toàn thế giới, theo tổng kết năm 2026 của Facebook)</li>
+            <li><a href="https://ankivn.com" target="_blank" rel="noopener"><strong>AnkiVN.com</strong></a> - Website tài liệu và hướng dẫn học với Anki</li>
+            <li><a href="https://haechivn.com" target="_blank" rel="noopener"><strong>HaechiVN.com</strong></a> - Website học tiếng Hàn cho du học sinh vừa học vừa làm, cùng bạn phát triển</li>
+          </ul>
+        </li>
+      </ul>
+      <p>Tôi mong muốn có cơ hội được tư vấn, hỗ trợ và xử lý hồ sơ, giấy tờ, giúp các bạn học sinh, sinh viên Việt Nam có cơ hội học tập và phát triển bản thân tại Hàn Quốc. Xin cảm ơn.</p>
     </div>
   </div>
 </section>
 
 <section id="strengths">
-  <div class="wrap reveal">
+  <div class="wrap">
     <h2>Kinh nghiệm liên quan đến công việc</h2>
-    <div class="strengths">
-      <div class="strength">
-        <h3>Chuẩn bị hồ sơ du học</h3>
-        <p>Tôi đã chuẩn bị hồ sơ nộp trường và hồ sơ visa nộp Lãnh sự quán cho chương trình trao đổi, chương trình thạc sĩ của mình và hồ sơ thạc sĩ của một người bạn. Từ kinh nghiệm này, tôi có thể hỗ trợ người nộp chuẩn bị hồ sơ du học.</p>
-      </div>
-      <div class="strength">
-        <h3>Kinh nghiệm xử lý hồ sơ và hành chính</h3>
-        <p>Tại Viện King Sejong Đà Lạt, tôi xử lý hồ sơ và giấy tờ của học viên trực tuyến thuộc các trung tâm du học, đồng thời hỗ trợ công việc hành chính khác.</p>
-      </div>
-      <div class="strength">
-        <h3>Tư vấn người học Việt Nam và quản lý cộng đồng</h3>
-        <p>Tại cộng đồng Anki Vietnam với hơn 70.000 thành viên, tôi trả lời và tư vấn các câu hỏi về cách học, và cố gắng giải thích dễ hiểu, phù hợp với hoàn cảnh của từng người.</p>
-      </div>
-      <div class="strength">
-        <h3>Dạy tiếng Hàn, phiên dịch Hàn Việt và dẫn chương trình</h3>
-        <p>Tôi đã dạy tiếng Hàn tại Trường Hàn Ngữ Việt Hàn Kanata (가나다 어학당) và Trường Đại học Đà Lạt, từng phiên dịch cho đội bóng của Học viện bóng đá SON và dẫn chương trình sự kiện của trường đại học. Tôi cũng có thể hỗ trợ tư vấn qua điện thoại, trực tuyến và làm nội dung mạng xã hội.</p>
+    <div class="job">
+      <div class="when">Chuẩn bị hồ sơ du học</div>
+      <div class="what">
+        <ul>
+          <li>Chuẩn bị hồ sơ nộp trường và hồ sơ visa nộp Lãnh sự quán</li>
+          <li>Có khả năng tìm hiểu yêu cầu của từng trường, chuẩn bị và xử lý hồ sơ cho người nộp</li>
+        </ul>
       </div>
     </div>
-    <div class="strength">
-      <h3>Ứng dụng AI vào công việc</h3>
-      <p>Tôi dùng thành thạo các công cụ AI như Claude, Gemini, ChatGPT, Claude Code, Codex, Antigravity, Hermes Agent để hỗ trợ công việc nói chung và học tập cá nhân nói riêng.</p>
+    <div class="job">
+      <div class="when">Xử lý hồ sơ và hành chính</div>
+      <div class="what">
+        <ul>
+          <li>Xử lý hồ sơ và giấy tờ của học viên trực tuyến thuộc các trung tâm du học tại Viện King Sejong Đà Lạt</li>
+          <li>Hỗ trợ công việc hành chính khác</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Tư vấn người học</div>
+      <div class="what">
+        <ul>
+          <li>Trả lời và tư vấn câu hỏi về cách học trong cộng đồng Anki Việt Nam</li>
+          <li>Giải thích dễ hiểu, phù hợp với hoàn cảnh của từng người</li>
+          <li>Có thể hỗ trợ tư vấn qua điện thoại, trực tuyến, sáng tạo và phát triển nội dung trên không gian mạng</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Dạy tiếng Hàn</div>
+      <div class="what">
+        <ul>
+          <li>Trường Hàn Ngữ Việt Hàn Kanata (가나다 어학당)</li>
+          <li>Trường Đại học Đà Lạt</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Phiên dịch</div>
+      <div class="what">
+        <ul>
+          <li>Phiên dịch cho Đoàn đại biểu tỉnh Lâm Đồng giao lưu, hợp tác với TP. Chuncheon (16/11/2026)</li>
+          <li>Phiên dịch cho đội bóng của Học viện bóng đá SON</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Dẫn chương trình</div>
+      <div class="what">
+        <ul>
+          <li>Dẫn chương trình sự kiện cho Khoa Quốc tế học, Trường Đại học Đà Lạt</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Ứng dụng AI</div>
+      <div class="what">
+        <ul>
+          <li>Dùng thành thạo các công cụ AI như Claude, Gemini, ChatGPT, Claude Code, Codex, Antigravity, Hermes Agent</li>
+          <li>Hỗ trợ công việc nói chung và học tập cá nhân nói riêng</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="alt" id="career">
-  <div class="wrap reveal">
+  <div class="wrap">
     <h2>Kinh nghiệm</h2>
 
     <div class="job">
       <div class="when">11/2026 - nay<br><span class="now">Hiện tại</span></div>
       <div class="what">
         <h3>HaechiVN - Website học tiếng Hàn cho người Việt</h3>
-        <p>Tôi cùng bạn lên ý tưởng và vận hành HaechiVN, website học tiếng Hàn cho người Việt. Từ khi ra mắt ngày 14/11/2026, sau khoảng 6 tuần trang đạt khoảng <strong>1.550</strong> lượt truy cập và <strong>19.000</strong> lượt xem. (tính đến 26/12/2026)</p>
         <ul>
+          <li>Cùng bạn lên ý tưởng và vận hành, ra mắt ngày 14/11/2026</li>
+          <li>Sau khoảng 6 tuần đạt khoảng <strong>1.550</strong> lượt truy cập và <strong>19.000</strong> lượt xem (tính đến 26/12/2026)</li>
           <li>Lên ý tưởng và định hướng vận hành website</li>
           <li>Lên ý tưởng hệ thống học và làm nội dung bằng flashcard và thuật toán lặp lại ngắt quãng (FSRS-6)</li>
           <li>Chuẩn bị mở rộng nội dung ôn thi TOPIK và Chương trình hội nhập xã hội (KIIP)</li>
@@ -342,16 +492,19 @@ html{scroll-padding-top:24px}
       <div class="when">09/2022 - nay<br><span class="now">Hiện tại</span></div>
       <div class="what">
         <h3>Thiết kế ấn phẩm trực tuyến (Viện King Sejong Đà Lạt)</h3>
-        <p>Thiết kế poster, standee, backdrop, leaflet, bìa sách, thiệp chúc mừng và làm file in.</p>
+        <ul>
+          <li>Thiết kế poster, standee, backdrop, leaflet, bìa sách, thiệp chúc mừng</li>
+          <li>Làm file in</li>
+        </ul>
       </div>
     </div>
 
     <div class="job">
       <div class="when">01/2020 - nay<br><span class="now">Hiện tại</span></div>
       <div class="what">
-        <h3>Anki Viet Nam Community &amp; Website</h3>
-        <p>Vận hành cộng đồng và website học tập trực tuyến cho người học Việt Nam. Website có khoảng <strong>37.800</strong> người truy cập và <strong>104.000</strong> lượt xem mỗi tháng. (tính đến 12/2026)</p>
+        <h3>Anki Việt Nam Community &amp; Website</h3>
         <ul>
+          <li>Website có khoảng <strong>37.800</strong> người truy cập và <strong>104.000</strong> lượt xem mỗi tháng (tính đến 12/2026)</li>
           <li>Định hướng phát triển và vận hành cộng đồng, kiểm duyệt bài viết, quản lý thành viên</li>
           <li>Trả lời và tư vấn các câu hỏi về cách học</li>
           <li>Định hướng và cải thiện website, lên ý tưởng và làm nội dung hướng dẫn</li>
@@ -360,10 +513,25 @@ html{scroll-padding-top:24px}
     </div>
 
     <div class="job">
+      <div class="when">11/2026</div>
+      <div class="what">
+        <h3>Phiên dịch cho Đoàn đại biểu tỉnh Lâm Đồng tại thành phố Chuncheon</h3>
+        <ul>
+          <li>Ngày <strong>16/11/2026</strong>, <strong>phiên dịch Hàn Việt</strong> trong chương trình giao lưu, hợp tác giữa tỉnh Lâm Đồng và thành phố Chuncheon</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
       <div class="when">12/2024 - 03/2025</div>
       <div class="what">
         <h3>Giảng viên thỉnh giảng, Trường Đại học Đà Lạt</h3>
-        <p>Giảng dạy môn <strong>Văn hóa giới trẻ Hàn Quốc</strong> cho sinh viên. Tôi phụ trách lên kế hoạch giảng dạy, soạn tài liệu, hướng dẫn sinh viên thuyết trình và thảo luận, ra đề và chấm bài, đồng thời trả lời câu hỏi của sinh viên về văn hóa Hàn Quốc và đời sống du học.</p>
+        <ul>
+          <li>Giảng dạy hai môn <strong>Văn hóa giới trẻ Hàn Quốc</strong> và <strong>Nhập môn tiếng Hàn</strong></li>
+          <li>Lên kế hoạch giảng dạy, soạn tài liệu</li>
+          <li>Hướng dẫn sinh viên thuyết trình và thảo luận, ra đề và chấm bài</li>
+          <li>Trả lời câu hỏi của sinh viên về văn hóa Hàn Quốc và đời sống du học</li>
+        </ul>
       </div>
     </div>
 
@@ -371,7 +539,12 @@ html{scroll-padding-top:24px}
       <div class="when">04/2024 - 03/2025</div>
       <div class="what">
         <h3>Giáo viên tiếng Hàn, Trường Hàn ngữ Việt Hàn Kanata</h3>
-        <p>Giảng dạy học viên ở nhiều trình độ, từ sơ cấp đến <strong>lớp luyện thi TOPIK</strong>. Tôi phụ trách dạy kết hợp bốn kỹ năng nghe, nói, đọc, viết, ra bài tập và đề kiểm tra, chấm bài, nhận xét cho học viên và tham gia soạn giáo trình tiếng Hàn.</p>
+        <ul>
+          <li>Giảng dạy từ sơ cấp đến <strong>lớp luyện thi TOPIK</strong></li>
+          <li>Dạy kết hợp bốn kỹ năng nghe, nói, đọc, viết</li>
+          <li>Ra bài tập và đề kiểm tra, chấm bài, nhận xét cho học viên</li>
+          <li>Tham gia soạn giáo trình tiếng Hàn</li>
+        </ul>
       </div>
     </div>
 
@@ -379,7 +552,9 @@ html{scroll-padding-top:24px}
       <div class="when">02/2024 - 04/2024</div>
       <div class="what">
         <h3>VK Media &amp; Travel</h3>
-        <p>Lập lịch trình tour và quản lý nhà hàng Hàn Quốc.</p>
+        <ul>
+          <li>Lập lịch trình tour và quản lý nhà hàng Hàn Quốc.</li>
+        </ul>
       </div>
     </div>
 
@@ -387,7 +562,9 @@ html{scroll-padding-top:24px}
       <div class="when">12/2022</div>
       <div class="what">
         <h3>Phiên dịch cho đội bóng Học viện bóng đá SON giao lưu tại Đà Lạt (Festival Hoa Đà Lạt 2022)</h3>
-        <p>Phụ trách <strong>phiên dịch Hàn Việt</strong> và hỗ trợ sự kiện giao lưu.</p>
+        <ul>
+          <li>Phụ trách <strong>phiên dịch Hàn Việt</strong> và hỗ trợ sự kiện giao lưu.</li>
+        </ul>
       </div>
     </div>
 
@@ -395,7 +572,6 @@ html{scroll-padding-top:24px}
       <div class="when">09/2022 - 03/2023</div>
       <div class="what">
         <h3>Viện King Sejong Đà Lạt</h3>
-        <p>Phụ trách quản lý hồ sơ học viên, giảng dạy tiếng Hàn, sự kiện văn hóa và giao lưu quốc tế.</p>
         <ul>
           <li>Xử lý <strong>hồ sơ và giấy tờ của học viên trực tuyến thuộc các trung tâm du học</strong>, hỗ trợ công việc hành chính khác</li>
           <li>Trợ giảng lớp tiếng Hàn sơ cấp và hướng dẫn học viên</li>
@@ -410,7 +586,9 @@ html{scroll-padding-top:24px}
       <div class="when">09/2022</div>
       <div class="what">
         <h3>Dẫn chương trình Buổi định hướng Tân sinh viên, Trường Đại học Đà Lạt</h3>
-        <p>Dẫn chương trình cho Khoa Quốc tế học, Trường Đại học Đà Lạt</p>
+        <ul>
+          <li>Dẫn chương trình cho Khoa Quốc tế học, Trường Đại học Đà Lạt</li>
+        </ul>
       </div>
     </div>
 
@@ -418,7 +596,9 @@ html{scroll-padding-top:24px}
       <div class="when">09/2022</div>
       <div class="what">
         <h3>Dẫn chương trình Lễ khai giảng năm học 2022, Trường Đại học Đà Lạt</h3>
-        <p>Dẫn chương trình buổi lễ khai giảng</p>
+        <ul>
+          <li>Dẫn chương trình buổi lễ khai giảng</li>
+        </ul>
       </div>
     </div>
 
@@ -426,7 +606,9 @@ html{scroll-padding-top:24px}
       <div class="when">12/2021</div>
       <div class="what">
         <h3>Dẫn chương trình Ngày hội Văn hóa Hàn Quốc</h3>
-        <p>Ngày <strong>05/12/2021</strong>, dẫn chương trình và <strong>phiên dịch Hàn Việt</strong></p>
+        <ul>
+          <li>Ngày <strong>05/12/2021</strong>, dẫn chương trình và <strong>phiên dịch Hàn Việt</strong></li>
+        </ul>
       </div>
     </div>
 
@@ -434,7 +616,11 @@ html{scroll-padding-top:24px}
       <div class="when">06/2018 - 09/2022</div>
       <div class="what">
         <h3>Khanh Lam Villa</h3>
-        <p>Đón tiếp khách, làm thủ tục nhận và trả phòng, đặt phòng và quản lý tình trạng phòng, giải đáp thắc mắc và xử lý phàn nàn của khách. Khoảng <strong>4 năm</strong> tiếp đón nhiều kiểu khách giúp tôi rèn thái độ giao tiếp thân thiện, điềm tĩnh.</p>
+        <ul>
+          <li>Đón tiếp khách, làm thủ tục nhận và trả phòng</li>
+          <li>Đặt phòng và quản lý tình trạng phòng</li>
+          <li>Giải đáp thắc mắc và xử lý phàn nàn của khách</li>
+        </ul>
       </div>
     </div>
 
@@ -442,7 +628,7 @@ html{scroll-padding-top:24px}
 </section>
 
 <section id="activities">
-  <div class="wrap reveal">
+  <div class="wrap">
     <h2>Hình ảnh hoạt động</h2>
     <div class="gallery">
       <figure>
@@ -462,61 +648,125 @@ html{scroll-padding-top:24px}
 </section>
 
 <section class="alt" id="education">
-  <div class="wrap reveal">
-    <div class="cols">
-      <div class="panel edu">
-        <h2>Học vấn</h2>
-        <div class="item">
-          <h3>Thạc sĩ Quản trị kinh doanh, Đại học Quốc gia Kangwon</h3>
-          <p>Đang theo học - <strong>học bổng toàn phần Global Chuncheon Scholarship</strong></p>
-        </div>
-        <div class="item">
-          <h3>Cử nhân Hàn Quốc học, Trường Đại học Đà Lạt</h3>
-          <p><strong>09/2019 - 06/2024</strong> - Điểm trung bình <strong>3,48/4,0</strong></p>
-        </div>
-        <div class="item">
-          <h3>Sinh viên trao đổi, Đại học Wonkwang</h3>
-          <p>Theo học với <strong>học bổng toàn phần</strong></p>
-        </div>
+  <div class="wrap">
+    <h2>Học vấn</h2>
+    <div class="job">
+      <div class="when">Đang theo học</div>
+      <div class="what">
+        <h3>Thạc sĩ Quản trị kinh doanh, Đại học Quốc gia Kangwon</h3>
+        <ul>
+          <li>Học bổng toàn phần GCS (Global Chuncheon Scholarship)</li>
+        </ul>
       </div>
+    </div>
+    <div class="job">
+      <div class="when">09/2019 - 06/2024</div>
+      <div class="what">
+        <h3>Cử nhân Hàn Quốc học, Trường Đại học Đà Lạt</h3>
+        <ul>
+          <li>Điểm trung bình 3,48/4,0</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Trao đổi</div>
+      <div class="what">
+        <h3>Sinh viên trao đổi, Đại học Wonkwang</h3>
+        <ul>
+          <li>Học bổng toàn phần</li>
+        </ul>
+      </div>
+    </div>
+    <h2 class="next">Thành tích</h2>
+    <div class="job line">
+      <div class="when">2023</div>
+      <div class="what">Học bổng KF Samsung</div>
+    </div>
+    <div class="job line">
+      <div class="when">2022</div>
+      <div class="what">Học bổng khuyến khích học tập, Trường Đại học Đà Lạt</div>
+    </div>
 
-      <div class="panel">
-        <h2>Ngoại ngữ</h2>
-        <div class="lang"><b>Tiếng Hàn</b><span class="lvl">Cao cấp - TOPIK cấp 5 (kỳ 109)</span></div>
-        <div class="lang"><b>Tiếng Việt</b><span class="lvl">Bản ngữ</span></div>
-        <div class="lang"><b>Tiếng Anh</b><span class="lvl">Sơ cấp</span></div>
-        <div class="lang"><b>Visa hiện có</b><span class="lvl">D-2</span></div>
+    <h2 class="next">Ngoại ngữ</h2>
+    <div class="job">
+      <div class="when">Tiếng Hàn</div>
+      <div class="what">
+        <h3>Cao cấp - TOPIK 5 (kỳ 109)</h3>
+        <ul>
+          <li>Tổng điểm <strong>203/300</strong></li>
+          <li>Nghe 68, Viết 65, Đọc 70 (thang điểm 100 mỗi phần)</li>
+          <li>Ngày thi 15/11/2026, có hiệu lực đến 21/12/2028</li>
+        </ul>
+        <a class="go file" href="images/topik-109.jpg" target="_blank" rel="noopener">Xem phiếu điểm TOPIK</a>
       </div>
+    </div>
+    <div class="job line">
+      <div class="when">Tiếng Việt</div>
+      <div class="what">Bản ngữ</div>
+    </div>
+    <div class="job line">
+      <div class="when">Tiếng Anh</div>
+      <div class="what">Sơ cấp</div>
     </div>
   </div>
 </section>
 
-<section class="alt" id="services">
-  <div class="wrap reveal">
-    <h2>Các dự án đang vận hành</h2>
-    <div class="service-cards">
-      <a class="service" href="https://haechivn.com" target="_blank" rel="noopener">
-        <h3>HaechiVN</h3>
-        <p>haechivn.com - Website học tiếng Hàn cho người Việt</p>
-        <span class="go">Truy cập &gt;</span>
-      </a>
-      <a class="service" href="https://ankivn.com" target="_blank" rel="noopener">
-        <h3>Anki Việt Nam</h3>
-        <p>ankivn.com - khoảng <strong>37.800</strong> người truy cập mỗi tháng</p>
-        <span class="go">Truy cập &gt;</span>
-      </a>
-      <a class="service" href="https://www.facebook.com/groups/ankivocabulary/" target="_blank" rel="noopener">
-        <h3>Cộng đồng Anki</h3>
-        <p>Nhóm Facebook Anki Vietnam - cộng đồng học tập <strong>hơn 70.000 thành viên</strong></p>
-        <span class="go">Truy cập &gt;</span>
-      </a>
+<section id="services">
+  <div class="wrap">
+    <h2>Các dự án</h2>
+    <div class="job">
+      <div class="when">HaechiVN</div>
+      <div class="what">
+        <ul>
+          <li>Website học tiếng Hàn cho người Việt</li>
+        </ul>
+        <a class="go" href="https://haechivn.com" target="_blank" rel="noopener">haechivn.com</a>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">AnkiVN.com</div>
+      <div class="what">
+        <ul>
+          <li>Website tài liệu và hướng dẫn học với Anki</li>
+          <li>Khoảng <strong>37.800</strong> người truy cập mỗi tháng</li>
+        </ul>
+        <a class="go" href="https://ankivn.com" target="_blank" rel="noopener">ankivn.com</a>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Anki Việt Nam</div>
+      <div class="what">
+        <ul>
+          <li>Nhóm Facebook học tập <strong>hơn 70.000</strong> thành viên</li>
+        </ul>
+        <a class="go" href="https://www.facebook.com/groups/ankivocabulary/" target="_blank" rel="noopener">facebook.com/groups/ankivocabulary</a>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Your Anki on Chrome</div>
+      <div class="what">
+        <ul>
+          <li>Tiện ích Chrome để học thẻ Anki ngay trong tab trình duyệt</li>
+        </ul>
+        <a class="go" href="https://chromewebstore.google.com/detail/your-anki-on-chrome/ckhdgdiaapaliaeiiikbaamiplighbfi" target="_blank" rel="noopener">Chrome Web Store</a>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Super Free TTS</div>
+      <div class="what">
+        <ul>
+          <li>Add-on Anki miễn phí, thêm âm thanh đọc (TTS) vào thẻ học, đồng tác giả</li>
+          <li><strong>13.000</strong> lượt tải</li>
+        </ul>
+        <a class="go" href="https://ankiweb.net/shared/info/351217314" target="_blank" rel="noopener">ankiweb.net/shared/info/351217314</a>
+      </div>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <span>LE HOANG PHUC - lehoangphuc7477@gmail.com - +82 10-3940-3686</span>
+    <span>Lê Hoàng Phúc - lehoangphuc7477@gmail.com</span>
     <span><a class="download-btn" href="LE-HOANG-PHUC-resume-vi.pdf" download>Tải CV PDF</a></span>
     <span>Cập nhật lần cuối 26/12/2026</span>
   </div>
@@ -526,14 +776,32 @@ html{scroll-padding-top:24px}
 
 <script>
 (function(){
-  var els=document.querySelectorAll(".reveal"),top=document.querySelector(".to-top");
-  if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("visible")});top.classList.add("show");return;}
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if(en.isIntersecting){en.target.classList.add("visible");io.unobserve(en.target);}
+  var last="",timers=new WeakMap();
+  function report(tip,msg){
+    if(msg===last)msg+="\u00A0"; // a repeated message must differ or VoiceOver skips it
+    last=msg;
+    clearTimeout(timers.get(tip));
+    tip.textContent=msg;tip.classList.add("on");
+    timers.set(tip,setTimeout(function(){tip.classList.remove("on");tip.textContent="";},1800));
+  }
+  function legacyCopy(text,button){ // in-app browsers can refuse the Clipboard API
+    var f=document.createElement("textarea");
+    f.value=text;f.readOnly=true;f.style.cssText="position:fixed;top:0;opacity:0";
+    document.body.append(f);f.select();
+    try{return document.execCommand("copy");}catch(e){return false;}
+    finally{f.remove();button.focus({preventScroll:true});}
+  }
+  document.querySelectorAll(".copy button").forEach(function(b){
+    b.addEventListener("click",async function(){
+      var tip=b.nextElementSibling;
+      var text=b.innerText.trim(),ok=true;
+      try{await navigator.clipboard.writeText(text);}catch(e){ok=legacyCopy(text,b);}
+      report(tip,ok?"Đã sao chép":"Không sao chép được");
     });
-  },{threshold:0.08});
-  els.forEach(function(e){io.observe(e)});
+  });
+
+  var top=document.querySelector(".to-top");
+  if(!("IntersectionObserver" in window)){top.classList.add("show");return;}
   new IntersectionObserver(function(entries){
     top.classList.toggle("show",!entries[entries.length-1].isIntersecting);
   }).observe(document.querySelector(".hero"));

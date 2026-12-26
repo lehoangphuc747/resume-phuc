@@ -37,7 +37,7 @@ html{scroll-padding-top:24px}
 @media screen{.contact{gap:0 18px}}
 @media screen and (max-width:640px){.copy button{min-height:40px}}
 @media screen and (max-width:360px){.badge{font-size:13px;padding:7px 11px}.badges{gap:6px}}
-@media print{.copy svg,.tip,.go.file{display:none}.copy button{min-height:0;padding:0}}
+@media print{.copy svg,.tip,.shot{display:none}.copy button{min-height:0;padding:0}}
 /* Phone held sideways: photo beside the text */
 @media screen and (max-height:500px) and (min-width:560px){
   .hero{padding:76px 0 16px}
@@ -81,6 +81,12 @@ html{scroll-padding-top:24px}
 .gallery figcaption b{display:block;color:var(--ink);font-size:17px;margin-bottom:2px}
 @media(max-width:860px){.gallery{grid-template-columns:1fr}.gallery img{height:auto;max-height:560px}}
 @media print{#activities{display:none}}
+/* Award and certificate photos shown in place */
+@media screen{.shot{display:block;width:fit-content;max-width:min(100%,480px);margin:12px 0 6px}}
+.shot.tall{max-width:min(100%,400px)}
+.shot img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 4px 24px rgba(0,0,0,.1)}
+.what>.shot{margin-left:20px;max-width:min(100% - 20px,480px)}
+.what>.shot.tall{max-width:min(100% - 20px,400px)}
 /* Desktop: wider column and larger text */
 @media screen and (min-width:1001px){
   .wrap{max-width:1240px;padding-inline:56px}

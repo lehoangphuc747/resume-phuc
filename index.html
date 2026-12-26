@@ -249,7 +249,7 @@ html{scroll-padding-top:24px}
 @media screen{.contact{gap:0 18px}}
 @media screen and (max-width:640px){.copy button{min-height:40px}}
 @media screen and (max-width:360px){.badge{font-size:13px;padding:7px 11px}.badges{gap:6px}}
-@media print{.copy svg,.tip,.go.file{display:none}.copy button{min-height:0;padding:0}}
+@media print{.copy svg,.tip,.shot{display:none}.copy button{min-height:0;padding:0}}
 /* Phone held sideways: photo beside the text */
 @media screen and (max-height:500px) and (min-width:560px){
   .hero{padding:76px 0 16px}
@@ -293,6 +293,12 @@ html{scroll-padding-top:24px}
 .gallery figcaption b{display:block;color:var(--ink);font-size:17px;margin-bottom:2px}
 @media(max-width:860px){.gallery{grid-template-columns:1fr}.gallery img{height:auto;max-height:560px}}
 @media print{#activities{display:none}}
+/* Award and certificate photos shown in place */
+@media screen{.shot{display:block;width:fit-content;max-width:min(100%,480px);margin:12px 0 6px}}
+.shot.tall{max-width:min(100%,400px)}
+.shot img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 4px 24px rgba(0,0,0,.1)}
+.what>.shot{margin-left:20px;max-width:min(100% - 20px,480px)}
+.what>.shot.tall{max-width:min(100% - 20px,400px)}
 /* Desktop: wider column and larger text */
 @media screen and (min-width:1001px){
   .wrap{max-width:1240px;padding-inline:56px}
@@ -391,7 +397,7 @@ html{scroll-padding-top:24px}
         <li><strong>Tự chuẩn bị 3 bộ hồ sơ du học Hàn Quốc</strong>, đều đạt <strong>học bổng toàn phần 100%</strong> và được cấp visa:
           <ul>
             <li>Trao đổi sinh viên, Đại học Wonkwang</li>
-            <li><strong>GCS</strong> (Global Chuncheon Scholarship) - Học bổng toàn phần chương trình thạc sĩ, Đại học Quốc gia Kangwon</li>
+            <li><strong>GCS</strong> (Global Chuncheon Scholarship) - Học bổng toàn phần chương trình thạc sĩ, Đại học Quốc gia Kangwon<a class="shot" href="images/hoc-bong-chuncheon.jpg" target="_blank" rel="noopener"><img src="images/hoc-bong-chuncheon.jpg" alt="Phó Thị trưởng Chuncheon trao giấy chứng nhận học bổng GCS" loading="lazy" width="1472" height="1280"></a></li>
             <li><strong>FGLP</strong> (Future Global Leader Program) - Học bổng toàn phần chương trình thạc sĩ, Đại học Quốc gia Gyeongsang (Mentor và xử lý hồ sơ)</li>
           </ul>
         </li>
@@ -671,7 +677,7 @@ html{scroll-padding-top:24px}
           <li>Học bổng toàn phần GCS (Global Chuncheon Scholarship)</li>
           <li>Giấy chứng nhận học bổng của thành phố Chuncheon, do Phó Thị trưởng Chuncheon trực tiếp trao</li>
         </ul>
-        <a class="go file" href="images/hoc-bong-chuncheon.jpg" target="_blank" rel="noopener">Xem ảnh trao học bổng GCS</a>
+        <a class="shot" href="images/hoc-bong-chuncheon.jpg" target="_blank" rel="noopener"><img src="images/hoc-bong-chuncheon.jpg" alt="Phó Thị trưởng Chuncheon trao giấy chứng nhận học bổng GCS" loading="lazy" width="1472" height="1280"></a>
       </div>
     </div>
     <div class="job">
@@ -708,7 +714,7 @@ html{scroll-padding-top:24px}
           <li>Đóng góp tổ chức chương trình ca nhạc từ thiện "Chắp cánh ước mơ" 5 và 6 của Hội Từ thiện Việt Nam tại Hàn Quốc</li>
           <li>Giấy chứng nhận đóng góp tích cực trong công tác tổ chức "Chắp cánh ước mơ 6" (Ansan, 28/09/2025)</li>
         </ul>
-        <a class="go file" href="images/chap-canh-uoc-mo-6.jpg" target="_blank" rel="noopener">Xem giấy chứng nhận</a>
+        <a class="shot" href="images/chap-canh-uoc-mo-6.jpg" target="_blank" rel="noopener"><img src="images/chap-canh-uoc-mo-6.jpg" alt="Giấy chứng nhận đóng góp tổ chức Chắp cánh ước mơ 6" loading="lazy" width="1486" height="1500"></a>
       </div>
     </div>
 
@@ -722,7 +728,7 @@ html{scroll-padding-top:24px}
           <li>Nghe 68, Viết 65, Đọc 70 (thang điểm 100 mỗi phần)</li>
           <li>Ngày thi 15/11/2026, có hiệu lực đến 21/12/2028</li>
         </ul>
-        <a class="go file" href="images/topik-109.jpg" target="_blank" rel="noopener">Xem phiếu điểm TOPIK</a>
+        <a class="shot" href="images/topik-109.jpg" target="_blank" rel="noopener"><img src="images/topik-109.jpg" alt="Phiếu điểm TOPIK kỳ 109, TOPIK 5" loading="lazy" width="1405" height="1656"></a>
       </div>
     </div>
     <div class="job line">

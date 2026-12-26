@@ -168,3 +168,6 @@ html{scroll-padding-top:24px}
   h2.next{margin-top:14px}
   footer{padding-top:8px}
 }
+
+/* The PDF ends with the CV itself */
+@media print{footer{display:none}}

@@ -11,7 +11,7 @@ Bilingual static site: Vietnamese at `/` (default) and Korean at `/ko/`, print-f
 - `index.html`, `ko/index.html` - built pages, do not edit by hand
 - `photo.jpg`, `images/` - profile photo and activity photos
 - `ho-so/` - self-introduction texts for applications (neutral version); not uploaded to the site
-- `LE-HOANG-PHUC-resume.pdf` - redesigned PDF resume rendered from the same design
+- `LE-HOANG-PHUC-resume.pdf` (Korean), `LE-HOANG-PHUC-resume-vi.pdf` (Vietnamese) - PDF resumes rendered from the built pages
 - `email-draft.md` - draft application email (not part of the website)
 
 ## Deploy on Cloudflare Workers
@@ -26,9 +26,10 @@ Only the built pages, photos and the PDF are uploaded; see `.assetsignore`. Push
 
 ## Edit
 
-Edit `src/page.html` (both languages side by side), run `python3 build.py`, push, then run `wrangler deploy`. To regenerate the Korean PDF after changes:
+Edit `src/page.html` (both languages side by side), run `python3 build.py`, push, then run `wrangler deploy`. To regenerate the PDFs after changes:
 
 ```bash
 pip install weasyprint
 python -m weasyprint ko/index.html LE-HOANG-PHUC-resume.pdf
+python -m weasyprint index.html LE-HOANG-PHUC-resume-vi.pdf
 ```

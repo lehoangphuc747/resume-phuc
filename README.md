@@ -1,12 +1,16 @@
 # resume-phuc
 
 One-page resume / portfolio website for LE HOANG PHUC (레황푹) - Vietnamese study-abroad counselor candidate in Korea.
-Korean-language static site, print-friendly (browser print produces a clean A4 resume).
+Bilingual static site: Vietnamese at `/` (default) and Korean at `/ko/`, print-friendly (browser print produces a clean A4 resume).
 
 ## Contents
 
-- `index.html` - the whole site in one file (inline CSS, photo embedded as data URI, no build step, no dependencies)
-- `photo.jpg` - profile photo asset (the same photo is embedded in index.html so the page works standalone)
+- `src/page.html` - the page template; every text is written as `[[Korean||Vietnamese]]`
+- `src/base.css`, `src/extra.css` - styles (extra.css holds the floating glass navbar and the photo gallery)
+- `build.py` - writes `index.html` (Vietnamese) and `ko/index.html` (Korean) from the template: `python3 build.py`
+- `index.html`, `ko/index.html` - built pages, do not edit by hand
+- `photo.jpg`, `images/` - profile photo and activity photos
+- `ho-so/` - self-introduction texts for applications (neutral version); not uploaded to the site
 - `LE-HOANG-PHUC-resume.pdf` - redesigned PDF resume rendered from the same design
 - `email-draft.md` - draft application email (not part of the website)
 
@@ -18,13 +22,13 @@ Live at https://resume-phuc.lphc664.workers.dev (static assets only, configured 
 wrangler deploy
 ```
 
-Only `index.html` and the PDF are uploaded; see `.assetsignore`. Pushing to `main` does not redeploy by itself.
+Only the built pages, photos and the PDF are uploaded; see `.assetsignore`. Pushing to `main` does not redeploy by itself.
 
 ## Edit
 
-Edit `index.html` directly, push, then run `wrangler deploy`. To regenerate the PDF after changes:
+Edit `src/page.html` (both languages side by side), run `python3 build.py`, push, then run `wrangler deploy`. To regenerate the Korean PDF after changes:
 
 ```bash
 pip install weasyprint
-python -m weasyprint index.html LE-HOANG-PHUC-resume.pdf
+python -m weasyprint ko/index.html LE-HOANG-PHUC-resume.pdf
 ```

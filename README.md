@@ -6,7 +6,7 @@ Bilingual static site: Vietnamese at `/` (default) and Korean at `/ko/`, print-f
 ## Contents
 
 - `src/page.html` - the page template; every text is written as `[[Korean||Vietnamese]]`
-- `src/base.css`, `src/extra.css` - styles (extra.css holds the floating glass navbar and the photo gallery)
+- `src/base.css`, `src/extra.css` - styles (extra.css holds the language toggle, back-to-top button, photo gallery and PDF rules)
 - `build.py` - writes `index.html` (Vietnamese) and `ko/index.html` (Korean) from the template: `python3 build.py`
 - `index.html`, `ko/index.html` - built pages, do not edit by hand
 - `photo.jpg`, `images/` - profile photo and activity photos

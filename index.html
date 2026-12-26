@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LE HOANG PHUC - CV ứng viên tư vấn du học Hàn Quốc</title>
 <meta name="theme-color" content="#f0f0f4">
-<meta name="description" content="CV của Lê Hoàng Phúc, ứng viên tư vấn du học Hàn Quốc từng trực tiếp du học tại Hàn. TOPIK cấp 5, visa D-2, học viên thạc sĩ Quản trị kinh doanh tại Đại học Quốc gia Kangwon.">
+<meta name="description" content="CV của Lê Hoàng Phúc, ứng tuyển vị trí tư vấn du học Hàn Quốc. TOPIK cấp 5, visa D-2, học viên thạc sĩ Quản trị kinh doanh tại Đại học Quốc gia Kangwon.">
 <link rel="alternate" hreflang="vi" href="./">
 <link rel="alternate" hreflang="ko" href="ko/">
 <style>
@@ -209,49 +209,20 @@ footer .download-btn{background:var(--now);color:var(--ink);margin-top:0;padding
   .strengths + .strength{margin-top:7px}
 }
 
-/* Floating glass navbar */
-html{scroll-padding-top:84px}
-.fnav{position:fixed;z-index:50;top:14px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;padding:6px;border-radius:999px;background:rgba(255,255,255,.52);backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);border:1px solid rgba(255,255,255,.75);box-shadow:0 8px 32px rgba(0,0,0,.12),inset 0 1px 0 rgba(255,255,255,.85);max-width:calc(100vw - 24px);transition:background .3s ease,box-shadow .3s ease}
-.fnav.scrolled{background:rgba(255,255,255,.66);box-shadow:0 12px 40px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.9)}
-.fnav .brand{font-weight:700;font-size:14px;letter-spacing:-.01em;color:var(--ink);white-space:nowrap;padding:8px 12px 8px 14px}
-.fnav .brand:hover{text-decoration:none}
-.fnav .links{display:flex;gap:2px;min-width:0;overflow-x:auto;scrollbar-width:none}
-.fnav .links::-webkit-scrollbar{display:none}
-@media screen and (max-width:1000px){.fnav .brand{display:none}}
-.fnav .links a{display:flex;align-items:center;white-space:nowrap;padding:8px 14px;border-radius:999px;font-size:14px;color:var(--ink);opacity:.78;transition:background .25s ease,opacity .25s ease}
-.fnav .links a:hover{opacity:1;text-decoration:none;background:rgba(255,255,255,.7)}
-.fnav .links a.on{opacity:1;font-weight:600;background:rgba(0,102,204,.14)}
-.fnav .lang{display:flex;gap:2px;margin-left:4px;padding:3px;border-radius:999px;background:rgba(0,0,0,.07)}
-.fnav .lang a{padding:6px 11px;border-radius:999px;font-size:13px;font-weight:700;color:var(--gray);line-height:1.2}
-.fnav .lang a:hover{text-decoration:none;color:var(--ink)}
-.fnav .lang a.cur{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
-.hero{padding-top:132px}
-@media screen and (min-width:1180px){
-  .wrap{max-width:min(1080px,calc(100vw - 340px))}
-  .fnav.side{top:50%;left:20px;transform:translateY(-50%);flex-direction:column;align-items:stretch;gap:6px;padding:10px;border-radius:26px;animation:navSide .5s cubic-bezier(.2,.8,.2,1)}
-  .fnav.side .brand{text-align:center;font-size:13px;padding:6px 10px 10px;border-bottom:1px solid rgba(0,0,0,.1)}
-  .fnav.side .links{flex-direction:column}
-  .fnav.side .links a{padding:10px 16px}
-  .fnav.side .lang{margin:4px 0 0;justify-content:center}
-  .fnav.back{animation:navTop .5s cubic-bezier(.2,.8,.2,1)}
-}
-@media screen and (min-width:1440px){.wrap{max-width:min(1120px,calc(100vw - 340px))}}
-@keyframes navSide{from{opacity:0;transform:translate(-32px,-50%)}to{opacity:1;transform:translate(0,-50%)}}
-@keyframes navTop{from{opacity:0;transform:translate(-50%,-16px)}to{opacity:1;transform:translate(-50%,0)}}
-@media screen and (max-width:760px){
-  html{scroll-padding-top:76px}
-  .fnav{left:8px;right:8px;transform:none;max-width:none;padding:5px}
-  .fnav .brand{display:none}
-  .fnav .links{flex:1;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .fnav .links::-webkit-scrollbar{display:none}
-  .fnav .links a{min-height:44px;padding:0 12px;font-size:14.5px}
-  .fnav .lang a{display:flex;align-items:center;min-height:38px;padding:0 10px}
-  .fnav.back{animation:none}
-  .hero{padding-top:96px}
-}
-@media screen and (max-width:640px){.hero{padding-top:88px}}
-@media(prefers-reduced-motion:reduce){.fnav.side,.fnav.back{animation:none}}
-@media print{.fnav{display:none}.hero{padding-top:2px}}
+
+/* Floating language toggle and back-to-top button */
+html{scroll-padding-top:24px}
+.langs,.to-top{position:fixed;z-index:50;border-radius:999px;background:rgba(255,255,255,.72);backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);border:1px solid rgba(255,255,255,.8);box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.langs{top:14px;right:16px;display:flex;gap:2px;padding:4px}
+.langs a{display:flex;align-items:center;justify-content:center;min-width:46px;min-height:44px;border-radius:999px;font-size:14px;font-weight:700;color:var(--gray)}
+.langs a:hover{text-decoration:none;color:var(--ink)}
+.langs a.cur{background:var(--ink);color:#fff}
+.to-top{right:16px;bottom:20px;display:flex;align-items:center;justify-content:center;width:48px;height:48px;color:var(--ink);visibility:hidden;opacity:0;transform:translateY(12px);transition:opacity .25s ease,transform .25s ease,visibility .25s}
+.to-top.show{visibility:visible;opacity:1;transform:none}
+@media screen and (max-width:1000px){.langs{position:absolute}}
+@media screen and (max-width:640px){.hero{padding-top:76px}footer{padding-bottom:84px}}
+@media(prefers-reduced-motion:reduce){.to-top{transition:none}}
+@media print{.langs,.to-top{display:none}}
 /* Activity photos */
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .gallery figure{margin:0;border-radius:22px;overflow:hidden;background:var(--card);box-shadow:0 4px 24px rgba(0,0,0,.06)}
@@ -261,10 +232,14 @@ html{scroll-padding-top:84px}
 .gallery figcaption b{display:block;color:var(--ink);font-size:17px;margin-bottom:2px}
 @media(max-width:860px){.gallery{grid-template-columns:1fr}.gallery img{height:auto;max-height:560px}}
 @media print{#activities{display:none}}
+.wrap>h2{margin-bottom:36px}
+@media(max-width:640px){.wrap>h2{margin-bottom:24px}}
 /* PDF: ccmp off keeps Vietnamese accents intact when text is copied or parsed */
 @media print{
   *{font-feature-settings:"ccmp" 0}
   h2,.sub{break-after:avoid}
+  .wrap>h2{margin-bottom:8px}
+  .contact{padding-right:120px}
   .sub{margin-bottom:8px}
   .job{padding:6px 0}
   .what p{margin:0}
@@ -282,20 +257,9 @@ html{scroll-padding-top:84px}
 </head>
 <body>
 
-<nav class="fnav" aria-label="Menu">
-  <a class="brand" href="#top">LE HOANG PHUC</a>
-  <div class="links">
-    <a href="#intro">Giới thiệu</a>
-    <a href="#strengths">Thế mạnh</a>
-    <a href="#career">Kinh nghiệm</a>
-    <a href="#activities">Hoạt động</a>
-    <a href="#education">Học vấn</a>
-    <a href="#services">Dự án</a>
-  </div>
-  <div class="lang">
-    <a href="./" hreflang="vi" lang="vi" class="cur" aria-current="page">VI</a>
-    <a href="ko/" hreflang="ko" lang="ko">KO</a>
-  </div>
+<nav class="langs" aria-label="Ngôn ngữ">
+  <a href="./" hreflang="vi" lang="vi" aria-label="Tiếng Việt" class="cur" aria-current="page">VI</a>
+  <a href="ko/" hreflang="ko" lang="ko" aria-label="한국어">KO</a>
 </nav>
 
 <header class="hero" id="top">
@@ -303,7 +267,6 @@ html{scroll-padding-top:84px}
     <img src="photo.jpg" alt="Ảnh chân dung Lê Hoàng Phúc">
     <p class="eyebrow">Ứng viên tư vấn du học Hàn Quốc</p>
     <h1>LE HOANG PHUC<span class="ko">Lê Hoàng Phúc</span></h1>
-    <p class="slogan">Người tư vấn du học <b>từng trực tiếp du học tại Hàn Quốc</b></p>
     <div class="contact">
       <span>Email <a href="mailto:lehoangphuc7477@gmail.com">lehoangphuc7477@gmail.com</a></span>
       <span>Điện thoại <a href="tel:+821039403686">+82 10-3940-3686</a></span>
@@ -312,7 +275,7 @@ html{scroll-padding-top:84px}
     <div class="badges">
       <span class="badge"><strong>Visa D-2</strong></span>
       <span class="badge"><strong>TOPIK cấp 5</strong></span>
-      <span class="badge">Thạc sĩ Quản trị kinh doanh, Đại học Quốc gia Kangwon</span>
+      <span class="badge">Đang học thạc sĩ Quản trị kinh doanh, Đại học Quốc gia Kangwon</span>
       <span class="badge">Tiếng Việt bản ngữ</span>
     </div>
     <a class="download-btn" href="LE-HOANG-PHUC-resume-vi.pdf" download>Tải CV PDF</a>
@@ -322,48 +285,40 @@ html{scroll-padding-top:84px}
 <section class="alt" id="intro">
   <div class="wrap reveal">
     <h2>Giới thiệu bản thân</h2>
-    <p class="sub">Tôi đã <strong>ba lần</strong> tự chuẩn bị hồ sơ du học, và cả ba lần đều trúng tuyển với <strong>học bổng toàn phần</strong>.</p>
     <div class="intro">
       <p>Xin chào, tôi là Lê Hoàng Phúc, ứng tuyển vị trí tư vấn du học Việt Nam.</p>
-      <p>Tôi đã ba lần tự tay chuẩn bị hồ sơ du học Hàn Quốc, và cả ba lần đều trúng tuyển, nhận học bổng toàn phần và được cấp visa. Hai lần là hồ sơ của chính tôi: chương trình trao đổi sinh viên tại Đại học Wonkwang và chương trình thạc sĩ ngành Quản trị kinh doanh tại Đại học Quốc gia Kangwon (Global Chuncheon Scholarship). Lần còn lại, tôi giúp một người bạn nộp hồ sơ thạc sĩ ngành Khoa học làm vườn tại Đại học Quốc gia Gyeongsang (Future Global Leader Program). Vì tự chuẩn bị từ hồ sơ nộp trường đến hồ sơ visa nộp Lãnh sự quán, tôi hiểu rõ người nộp hay gặp khó khăn ở đâu. Tại Viện King Sejong Đà Lạt, tôi xử lý hồ sơ cho học viên trực tuyến của các trung tâm du học, nhờ đó rèn được thói quen kiểm tra kỹ lưỡng và giải thích phù hợp với từng người. Tôi cũng đạt TOPIK cấp 5, có thể xem xét hồ sơ và trao đổi công việc bằng tiếng Hàn.</p>
-      <p>Tôi thích học hỏi và cũng thấy vui khi giúp người khác học. Tôi tham gia quản lý <strong>Anki Vietnam</strong>, cộng đồng học tập <strong>hơn 70.000 thành viên</strong>. Theo tổng kết cuối năm 2026 của Facebook, cộng đồng này thuộc <strong>top 10%</strong> nhóm giáo dục và thông tin trên toàn thế giới. Website của cộng đồng có khoảng <strong>37.800</strong> người truy cập và <strong>104.000</strong> lượt xem mỗi tháng.</p>
-      <p>Dù nhận học bổng toàn phần, tôi vẫn đi làm thêm để nâng cao năng lực tiếng Hàn. Ở đó, tôi nhận ra nhiều du học sinh vừa học vừa làm gần như không còn thời gian học tiếng Hàn. Vì vậy, tôi cùng bạn phát triển HaechiVN, trang web giúp mọi người học tiếng Hàn cả trên đường đi làm hay trong giờ nghỉ. Sau khoảng 6 tuần ra mắt, trang web đạt khoảng <strong>1.550</strong> lượt truy cập và <strong>19.000</strong> lượt xem.</p>
-      <p>Từ những kinh nghiệm này, tôi sẽ hướng dẫn học sinh Việt Nam một cách chính xác và trung thực, ngay từ lúc chuẩn bị giấy tờ đầu tiên. Xin cảm ơn.</p>
-    </div>
-    <div class="stats">
-      <div class="stat"><b>3 lần</b><span>Tự chuẩn bị hồ sơ du học, trúng tuyển với học bổng toàn phần</span></div>
-      <div class="stat"><b>70.000+</b><span>Thành viên cộng đồng Anki Vietnam</span></div>
-      <div class="stat"><b>37.800</b><span>Người truy cập ankivn.com mỗi tháng</span></div>
-      <div class="stat"><b>TOPIK cấp 5</b><span>Đang có visa D-2</span></div>
+      <p>Tôi từng chuẩn bị ba bộ hồ sơ du học Hàn Quốc, đều được nhận học bổng và cấp visa. Hai bộ là của chính tôi: chương trình trao đổi sinh viên tại Đại học Wonkwang và chương trình thạc sĩ ngành Quản trị kinh doanh tại Đại học Quốc gia Kangwon (Global Chuncheon Scholarship). Bộ còn lại, tôi giúp một người bạn nộp hồ sơ thạc sĩ ngành Khoa học làm vườn tại Đại học Quốc gia Gyeongsang (Future Global Leader Program). Vì tự chuẩn bị từ hồ sơ nộp trường đến hồ sơ visa nộp Lãnh sự quán, tôi hiểu những chỗ người nộp thường gặp khó khăn. Tại Viện King Sejong Đà Lạt, tôi xử lý hồ sơ cho học viên trực tuyến của các trung tâm du học, nhờ đó rèn được thói quen kiểm tra kỹ lưỡng và giải thích phù hợp với từng người. Tôi cũng đạt TOPIK cấp 5, có thể xem xét hồ sơ và trao đổi công việc bằng tiếng Hàn.</p>
+      <p>Tôi thích học hỏi và cũng thấy vui khi giúp người khác học. Tôi tham gia quản lý Anki Vietnam, cộng đồng học tập hơn 70.000 thành viên. Theo tổng kết cuối năm 2026 của Facebook, cộng đồng này thuộc top 10% nhóm giáo dục và thông tin trên toàn thế giới. Website của cộng đồng có khoảng 37.800 người truy cập và 104.000 lượt xem mỗi tháng.</p>
+      <p>Tôi đi làm thêm để trau dồi tiếng Hàn. Ở đó, tôi thấy nhiều du học sinh vừa học vừa làm gần như không còn thời gian học tiếng Hàn. Vì vậy, tôi cùng bạn phát triển HaechiVN, trang web giúp mọi người học tiếng Hàn cả trên đường đi làm hay trong giờ nghỉ. Sau khoảng 6 tuần ra mắt, trang web đạt khoảng 1.550 lượt truy cập và 19.000 lượt xem.</p>
+      <p>Với những kinh nghiệm này, tôi mong được hướng dẫn học sinh Việt Nam chuẩn bị hồ sơ một cách chính xác và trung thực. Xin cảm ơn.</p>
     </div>
   </div>
 </section>
 
 <section id="strengths">
   <div class="wrap reveal">
-    <h2>Thế mạnh cho công việc tư vấn du học</h2>
-    <p class="sub">Những kinh nghiệm tôi có được ở cả hai vị trí: người nộp hồ sơ và người hỗ trợ.</p>
+    <h2>Kinh nghiệm liên quan đến công việc</h2>
     <div class="strengths">
       <div class="strength">
-        <h3>Tự trải qua toàn bộ quá trình chuẩn bị du học</h3>
-        <p>Tôi đã <strong>ba lần</strong> tự chuẩn bị hồ sơ nộp trường và hồ sơ visa nộp Lãnh sự quán, cho chương trình trao đổi sinh viên, chương trình thạc sĩ của mình và hồ sơ thạc sĩ của một người bạn, và cả ba lần đều <strong>trúng tuyển với học bổng toàn phần</strong>. Nhờ vậy, tôi có thể <strong>chuẩn bị và xử lý hồ sơ du học chính xác</strong> cho người nộp.</p>
+        <h3>Chuẩn bị hồ sơ du học</h3>
+        <p>Tôi đã chuẩn bị hồ sơ nộp trường và hồ sơ visa nộp Lãnh sự quán cho chương trình trao đổi, chương trình thạc sĩ của mình và hồ sơ thạc sĩ của một người bạn. Từ kinh nghiệm này, tôi có thể hỗ trợ người nộp chuẩn bị hồ sơ du học.</p>
       </div>
       <div class="strength">
         <h3>Kinh nghiệm xử lý hồ sơ và hành chính</h3>
-        <p>Tại Viện King Sejong Đà Lạt, tôi xử lý <strong>hồ sơ và giấy tờ của học viên trực tuyến thuộc các trung tâm du học</strong>, đồng thời phụ trách công việc hành chính với Quỹ Viện King Sejong. Tôi có thói quen kiểm tra kỹ và xử lý hồ sơ chính xác.</p>
+        <p>Tại Viện King Sejong Đà Lạt, tôi xử lý hồ sơ và giấy tờ của học viên trực tuyến thuộc các trung tâm du học, đồng thời phụ trách công việc hành chính với Quỹ Viện King Sejong.</p>
       </div>
       <div class="strength">
         <h3>Tư vấn người học Việt Nam và quản lý cộng đồng</h3>
-        <p>Tại cộng đồng <strong>Anki Vietnam</strong> với <strong>hơn 70.000 thành viên</strong>, tôi trả lời và tư vấn các câu hỏi về cách học, từ đó rèn được khả năng nắm bắt hoàn cảnh của từng người và truyền đạt thông tin cần thiết một cách dễ hiểu.</p>
+        <p>Tại cộng đồng Anki Vietnam với hơn 70.000 thành viên, tôi trả lời và tư vấn các câu hỏi về cách học, và cố gắng giải thích dễ hiểu, phù hợp với hoàn cảnh của từng người.</p>
       </div>
       <div class="strength">
         <h3>Dạy tiếng Hàn, phiên dịch Hàn Việt và dẫn chương trình</h3>
-        <p>Tôi đã dạy tiếng Hàn tại Viện King Sejong, trung tâm tiếng Hàn và trường đại học, từng <strong>phiên dịch cho đội bóng của Học viện bóng đá SON</strong> và <strong>dẫn chương trình sự kiện của trường đại học</strong>. Tôi có thể đóng góp ngay ở <strong>tư vấn qua điện thoại và trực tuyến, cũng như làm nội dung mạng xã hội</strong>.</p>
+        <p>Tôi đã dạy tiếng Hàn tại Viện King Sejong, trung tâm tiếng Hàn và trường đại học, từng phiên dịch cho đội bóng của Học viện bóng đá SON và dẫn chương trình sự kiện của trường đại học. Tôi cũng có thể hỗ trợ tư vấn qua điện thoại, trực tuyến và làm nội dung mạng xã hội.</p>
       </div>
     </div>
     <div class="strength">
       <h3>Ứng dụng AI vào công việc</h3>
-      <p>Tôi dùng <strong>các công cụ AI như Claude, Gemini</strong> trong công việc thực tế: phát triển website HaechiVN, làm nội dung, dịch thuật và <strong>tự động hóa các việc lặp lại</strong>. Mọi kết quả tôi đều tự kiểm tra trước khi sử dụng.</p>
+      <p>Tôi dùng các công cụ AI như Claude, Gemini trong công việc thực tế: phát triển website HaechiVN, làm nội dung, dịch thuật và tự động hóa các việc lặp lại. Mọi kết quả tôi đều tự kiểm tra trước khi sử dụng.</p>
     </div>
   </div>
 </section>
@@ -371,7 +326,6 @@ html{scroll-padding-top:84px}
 <section class="alt" id="career">
   <div class="wrap reveal">
     <h2>Kinh nghiệm</h2>
-    <p class="sub">12 kinh nghiệm trải dài từ giảng dạy, tư vấn, phiên dịch đến quản lý cộng đồng.</p>
 
     <div class="job">
       <div class="when">11/2026 - nay<br><span class="now">Hiện tại</span></div>
@@ -493,7 +447,6 @@ html{scroll-padding-top:84px}
 <section id="activities">
   <div class="wrap reveal">
     <h2>Hình ảnh hoạt động</h2>
-    <p class="sub">Một vài khoảnh khắc khi dẫn chương trình và tham gia giao lưu văn hóa.</p>
     <div class="gallery">
       <figure>
         <img src="images/mc-su-kien.jpg" alt="Dẫn chương trình sự kiện trong trang phục hanbok" loading="lazy" width="1400" height="1070">
@@ -544,7 +497,6 @@ html{scroll-padding-top:84px}
 <section class="alt" id="services">
   <div class="wrap reveal">
     <h2>Các dự án đang vận hành</h2>
-    <p class="sub">Ba nền tảng nơi tôi gặp gỡ người học Việt Nam mỗi ngày.</p>
     <div class="service-cards">
       <a class="service" href="https://haechivn.com" target="_blank" rel="noopener">
         <h3>HaechiVN</h3>
@@ -573,43 +525,21 @@ html{scroll-padding-top:84px}
   </div>
 </footer>
 
+<a class="to-top" href="#top" aria-label="Lên đầu trang"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+
 <script>
 (function(){
-  var els=document.querySelectorAll(".reveal");
-  if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("visible")});return;}
+  var els=document.querySelectorAll(".reveal"),top=document.querySelector(".to-top");
+  if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("visible")});top.classList.add("show");return;}
   var io=new IntersectionObserver(function(entries){
     entries.forEach(function(en){
       if(en.isIntersecting){en.target.classList.add("visible");io.unobserve(en.target);}
     });
   },{threshold:0.08});
   els.forEach(function(e){io.observe(e)});
-  var links={};
-  document.querySelectorAll(".fnav .links a").forEach(function(a){links[a.getAttribute("href").slice(1)]=a});
-  var spy=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if(!en.isIntersecting)return;
-      for(var k in links)links[k].classList.toggle("on",k===en.target.id);
-    });
-  },{rootMargin:"-45% 0px -50% 0px"});
-  Object.keys(links).forEach(function(id){var s=document.getElementById(id);if(s)spy.observe(s)});
-})();
-(function(){
-  var nav=document.querySelector(".fnav"),hero=document.querySelector(".hero");
-  var wide=window.matchMedia("(min-width:1180px)");
-  var ticking=false;
-  function update(){
-    ticking=false;
-    var y=window.scrollY||window.pageYOffset;
-    nav.classList.toggle("scrolled",y>8);
-    var side=wide.matches&&y>hero.offsetHeight*0.55;
-    var isSide=nav.classList.contains("side");
-    if(side&&!isSide){nav.classList.remove("back");nav.classList.add("side");}
-    else if(!side&&isSide){nav.classList.remove("side");if(wide.matches)nav.classList.add("back");}
-  }
-  window.addEventListener("scroll",function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
-  if(wide.addEventListener)wide.addEventListener("change",update);
-  nav.addEventListener("animationend",function(){nav.classList.remove("back")});
-  update();
+  new IntersectionObserver(function(entries){
+    top.classList.toggle("show",!entries[entries.length-1].isIntersecting);
+  }).observe(document.querySelector(".hero"));
 })();
 </script>
 </body>

@@ -301,6 +301,27 @@ html{scroll-padding-top:24px}
 .shot img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 4px 24px rgba(0,0,0,.1)}
 .what>.shot{margin-left:20px;max-width:min(100% - 20px,480px)}
 .what>.shot.tall{max-width:min(100% - 20px,400px)}
+/* Tap a photo to see it large */
+.zoom{display:block}
+.zoom,.shot{cursor:zoom-in}
+.zoom:focus-visible{outline:3px solid var(--link);outline-offset:-3px}
+.viewer{margin:auto;padding:0;border:0;background:none;max-width:none;max-height:none;overflow:hidden}
+.viewer:modal{overscroll-behavior:contain}
+.viewer::backdrop{background:rgba(0,0,0,.82);overflow:hidden;overscroll-behavior:contain}
+.viewer img{display:block;width:auto;height:auto;max-width:94vw;max-height:92vh;max-height:92svh;border-radius:12px}
+.viewer button{position:absolute;top:10px;right:10px;display:flex;align-items:center;justify-content:center;width:46px;height:46px;border:0;border-radius:50%;background:rgba(0,0,0,.62);color:#fff;cursor:pointer}
+.viewer button:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+@media print{.viewer{display:none}}
+@media screen and (max-width:640px){
+  .gallery .zoom img{height:240px}
+  .gallery figure.wide .zoom img{height:auto}
+  .intro li a:not(.shot){padding:9px 0}
+  .go{min-height:44px}
+  .viewer img{cursor:zoom-in}
+  .viewer.full{max-width:100vw;max-height:100vh;max-height:100svh;overflow:auto}
+  .viewer.full img{width:230vw;max-width:none;max-height:none;border-radius:0;cursor:zoom-out}
+  .viewer.full button{position:fixed}
+}
 /* Desktop: wider column and larger text */
 @media screen and (min-width:1001px){
   .wrap{max-width:1240px;padding-inline:56px}
@@ -399,7 +420,7 @@ html{scroll-padding-top:24px}
         <li><strong>한국 유학 서류를 직접 3회 준비</strong>하여 모두 <strong>100% 전액 장학금</strong>을 받고 비자를 발급받았습니다.
           <ul>
             <li>원광대학교 교환학생</li>
-            <li><strong>GCS</strong> (Global Chuncheon Scholarship) - 강원대학교 석사과정 전액 장학금<a class="shot" href="../images/hoc-bong-chuncheon.jpg" target="_blank" rel="noopener"><img src="../images/hoc-bong-chuncheon.jpg" alt="춘천시 부시장에게 GCS 장학 증서를 받는 모습" loading="lazy" width="1472" height="1280"></a></li>
+            <li><strong>GCS</strong> (Global Chuncheon Scholarship) - 강원대학교 석사과정 전액 장학금<a class="shot" href="../images/hoc-bong-chuncheon.jpg"><img src="../images/hoc-bong-chuncheon.jpg" alt="춘천시 부시장에게 GCS 장학 증서를 받는 모습" loading="lazy" width="1472" height="1280"></a></li>
             <li><strong>FGLP</strong> (Future Global Leader Program) - 경상국립대학교 석사과정 전액 장학금 (멘토링 및 서류 처리)</li>
           </ul>
         </li>
@@ -649,23 +670,23 @@ html{scroll-padding-top:24px}
     <h2>활동 사진</h2>
     <div class="gallery">
       <figure>
-        <img src="../images/mc-su-kien.jpg" alt="한복을 입고 2022학년도 개강식을 진행하는 모습" loading="lazy" width="1400" height="1070">
+        <a class="zoom" href="../images/mc-su-kien.jpg"><img src="../images/mc-su-kien.jpg" alt="한복을 입고 2022학년도 개강식을 진행하는 모습" loading="lazy" width="1400" height="1070"></a>
         <figcaption><b>2022학년도 개강식 MC</b>달랏대학교</figcaption>
       </figure>
       <figure>
-        <img src="../images/mc-2021.jpg" alt="한국문화축제의 날 행사 진행 준비 모습" loading="lazy" width="1400" height="1051">
+        <a class="zoom" href="../images/mc-2021.jpg"><img src="../images/mc-2021.jpg" alt="한국문화축제의 날 행사 진행 준비 모습" loading="lazy" width="1400" height="1051"></a>
         <figcaption><b>한국문화축제의 날 MC</b>한복을 입고 행사 진행 준비</figcaption>
       </figure>
       <figure>
-        <img class="top" src="../images/giao-luu-van-hoa.jpg" alt="달랏대학교 문화 교류 행사" loading="lazy" width="600" height="900">
+        <a class="zoom" href="../images/giao-luu-van-hoa.jpg"><img class="top" src="../images/giao-luu-van-hoa.jpg" alt="달랏대학교 문화 교류 행사" loading="lazy" width="600" height="900"></a>
         <figcaption><b>문화 교류 행사</b>달랏대학교</figcaption>
       </figure>
       <figure>
-        <img class="low" src="../images/chap-canh-uoc-mo-6.jpg" alt="자선 음악회 Chắp cánh ước mơ 6 기여 증명서" loading="lazy" width="1486" height="1500">
+        <a class="zoom" href="../images/chap-canh-uoc-mo-6.jpg"><img class="low" src="../images/chap-canh-uoc-mo-6.jpg" alt="자선 음악회 Chắp cánh ước mơ 6 기여 증명서" loading="lazy" width="1486" height="1500"></a>
         <figcaption><b>자선 음악회 Chắp cánh ước mơ 6</b>주한 베트남 자선 봉사단, 안산, 2025.09.28</figcaption>
       </figure>
       <figure class="wide">
-        <img src="../images/chap-canh-uoc-mo-san-khau.jpg" alt="자선 음악회 Chắp cánh ước mơ 무대에서 증명서를 받는 운영진" loading="lazy" width="1080" height="720">
+        <a class="zoom" href="../images/chap-canh-uoc-mo-san-khau.jpg"><img src="../images/chap-canh-uoc-mo-san-khau.jpg" alt="자선 음악회 Chắp cánh ước mơ 무대에서 증명서를 받는 운영진" loading="lazy" width="1080" height="720"></a>
         <figcaption><b>자선 음악회 Chắp cánh ước mơ 사무국</b>주한 베트남 자선 봉사단</figcaption>
       </figure>
     </div>
@@ -683,7 +704,7 @@ html{scroll-padding-top:24px}
           <li>GCS (Global Chuncheon Scholarship) 전액 장학금</li>
           <li>춘천시 장학 증서, 춘천시 부시장 직접 수여</li>
         </ul>
-        <a class="shot" href="../images/hoc-bong-chuncheon.jpg" target="_blank" rel="noopener"><img src="../images/hoc-bong-chuncheon.jpg" alt="춘천시 부시장에게 GCS 장학 증서를 받는 모습" loading="lazy" width="1472" height="1280"></a>
+        <a class="shot" href="../images/hoc-bong-chuncheon.jpg"><img src="../images/hoc-bong-chuncheon.jpg" alt="춘천시 부시장에게 GCS 장학 증서를 받는 모습" loading="lazy" width="1472" height="1280"></a>
       </div>
     </div>
     <div class="job">
@@ -720,7 +741,7 @@ html{scroll-padding-top:24px}
           <li>주한 베트남 자선 봉사단의 자선 음악회 "Chắp cánh ước mơ" 5회 및 6회 행사 준비와 운영에 기여, "Chắp cánh ước mơ 6" 사무국으로 참여</li>
           <li>"Chắp cánh ước mơ 6" 행사 개최 기여 증명서 (안산, 2025.09.28)</li>
         </ul>
-        <a class="shot" href="../images/chap-canh-uoc-mo-6.jpg" target="_blank" rel="noopener"><img src="../images/chap-canh-uoc-mo-6.jpg" alt="Chắp cánh ước mơ 6 기여 증명서" loading="lazy" width="1486" height="1500"></a>
+        <a class="shot" href="../images/chap-canh-uoc-mo-6.jpg"><img src="../images/chap-canh-uoc-mo-6.jpg" alt="Chắp cánh ước mơ 6 기여 증명서" loading="lazy" width="1486" height="1500"></a>
       </div>
     </div>
 
@@ -734,7 +755,7 @@ html{scroll-padding-top:24px}
           <li>듣기 68, 쓰기 65, 읽기 70 (각 100점 만점)</li>
           <li>시험일 2026.11.15, 성적 유효기간 2028.12.21</li>
         </ul>
-        <a class="shot" href="../images/topik-109.jpg" target="_blank" rel="noopener"><img src="../images/topik-109.jpg" alt="제109회 TOPIK 성적표, 5급" loading="lazy" width="1405" height="1656"></a>
+        <a class="shot" href="../images/topik-109.jpg"><img src="../images/topik-109.jpg" alt="제109회 TOPIK 성적표, 5급" loading="lazy" width="1405" height="1656"></a>
       </div>
     </div>
     <div class="job line">
@@ -811,6 +832,10 @@ html{scroll-padding-top:24px}
 
 <a class="to-top" href="#top" aria-label="맨 위로"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
 
+<dialog class="viewer" closedby="any" aria-label="사진 크게 보기">
+  <img alt="">
+  <form method="dialog"><button aria-label="닫기" autofocus><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
+</dialog>
 <script>
 (function(){
   var last="",timers=new WeakMap();
@@ -835,6 +860,28 @@ html{scroll-padding-top:24px}
       try{await navigator.clipboard.writeText(text);}catch(e){ok=legacyCopy(text,b);}
       report(tip,ok?"복사됨":"복사 실패");
     });
+  });
+
+  var viewer=document.querySelector(".viewer"),big=viewer.querySelector("img");
+  document.querySelectorAll(".zoom,.shot").forEach(function(a){
+    a.addEventListener("click",function(e){
+      if(e.ctrlKey||e.metaKey||e.shiftKey||!viewer.showModal)return; // the link itself still opens the file
+      e.preventDefault();
+      var img=a.querySelector("img");
+      big.width=img.getAttribute("width");big.height=img.getAttribute("height");
+      big.alt=img.alt;big.src=a.href;
+      viewer.showModal();
+    });
+  });
+  big.addEventListener("click",function(e){ // phones: tap again to read small print
+    var r=big.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+    viewer.classList.toggle("full");
+    viewer.scrollTo(x*big.offsetWidth-innerWidth/2,y*big.offsetHeight-innerHeight/2);
+  });
+  viewer.addEventListener("close",function(){viewer.classList.remove("full");});
+  if(!("closedBy" in HTMLDialogElement.prototype))viewer.addEventListener("click",function(e){ // Safari
+    var r=viewer.getBoundingClientRect();
+    if(e.target===viewer&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))viewer.close();
   });
 
   var top=document.querySelector(".to-top");
